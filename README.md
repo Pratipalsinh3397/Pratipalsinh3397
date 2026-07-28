@@ -1,4 +1,4 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0C4091&height=200&section=header&text=Hi%20there,%20I'm%20%Pratipalsinh%20Rana%&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=&descAlignY=55&descSize=20" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=4C178D&height=200&section=header&text=Hi%20there,%20I'm%20%Pratipalsinh%20Rana%&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=&descAlignY=55&descSize=20" />
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=2E9EF7&center=true&vCenter=true&width=600&lines=Aspiring+Data+Analyst+%F0%9F%91%8B;Turning+Data+into+Decisions;Excel+%7C+SQL+%7C+Power+BI+%7C+Python;Always+Learning%2C+Always+Growing" alt="Typing SVG" />
@@ -72,4 +72,4 @@
   <img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake.svg" width="100%" />
 </p> -->
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0C4091&height=120&section=footer" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=4C178D&height=120&section=footer" />
