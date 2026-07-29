@@ -50,12 +50,15 @@
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.shion.dev/api?username=Pratipalsinh3397&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-  <img height="165" src="https://github-readme-stats.shion.dev/api/top-langs/?username=Pratipalsinh3397&layout=compact&theme=tokyonight&hide_border=true" />
+  <!-- <img height="165" src="https://github-readme-stats.shion.dev/api?username=Pratipalsinh3397&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" /> --> 
+  <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=Pratipalsinh3397&cache_seconds=7200&layout=compact&theme=tokyonight&border_radius=10&hide_border=true" alt="Pratipalsinh3397's GitHub Stats" />
+  <!-- <img height="165" src="https://github-readme-stats.shion.dev/api/top-langs/?username=Pratipalsinh3397&layout=compact&theme=tokyonight&hide_border=true" /> -->
+   <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=Pratipalsinh3397&langs_count=8&layout=compact&theme=tokyonight&border_radius=10&hide_border=true" alt="Top Languages" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=Pratipalsinh3397&theme=tokyonight&hide_border=true" />
+  <!-- <img src="https://streak-stats.demolab.com/?user=Pratipalsinh3397&theme=tokyonight&hide_border=true" /> -->
+  <img src="https://streak-stats.demolab.com/?user=Pratipalsinh3397&theme=tokyonight&hide_border=true&cache_seconds=86400" alt="Pratipalsinh3397's GitHub Streak" width="49%" />
 </p>
 
 ---
